@@ -13,14 +13,18 @@ class XitingApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const seed = Color(0xFFB85C38);
+    const seed = Colors.deepOrange;
     return MaterialApp(
       title: 'Xiting Recipes',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: seed, brightness: Brightness.light),
         useMaterial3: true,
-        appBarTheme: const AppBarTheme(centerTitle: true),
+        appBarTheme: const AppBarTheme(
+          centerTitle: true,
+          backgroundColor: seed,
+          foregroundColor: Colors.white,
+        ),
       ),
       home: const MainNavigation(),
     );
